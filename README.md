@@ -70,8 +70,7 @@ ________________________________________________________________________________
 42. Avanade Client Value Creation Recognition | Mountain View & San Francisco
 ____________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
-#### BIG TECH AI FDE LEADERSHIP (2014-Present) 
-* 💟 Incoming Accenture Mountain View AI Forward Deployed Engineering Associate Manager 
+#### BIG TECH AI FDE LEADERSHIP (2014-Present)  
 * ‼️ Incoming AI at Fortune 500 Information Technology Company Mountain View 
 * 🧮 Incoming AI at Fortune 500 Information Technology Company Mountain View 
 * 🏡 Incoming Accenture Mountain View DSSG Lead at UWBA Phase 7, leading 6 Data Scientists (Repo)
