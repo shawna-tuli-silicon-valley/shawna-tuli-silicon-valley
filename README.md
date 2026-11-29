@@ -14,7 +14,7 @@ ________________________________________________________________________________
 3. Mountain View & San Francisco Amazon ML & Data Science and Product Strategy - [Amazon](https://www.aboutamazon.com/artificial-intelligence-ai-news) (2 years at Amazon Mailbox Core; 4 weeks at [Amazon Web Services Sharecare](https://www.sharecare.com/); 11 weeks at [Amazon](https://www.aboutamazon.com/artificial-intelligence-ai-news) ML)
 4. Mountain View & San Francisco Meta ML & Data Science and Product Strategy - [Meta](https://www.meta.com/about/)
 5. Mountain View & San Francisco Accenture & Avanade ML & Data Science and Strategy - [Accenture](https://www.accenture.com/us-en/services/data-ai) & [Avanade](https://www.avanade.com/en-us/services/artificial-intelligence) (6.5 years)
-6. Mountain View & San Francisco Accenture & Avanade Solution Architecture - [Accenture](https://www.accenture.com/us-en/services/data-ai) & [Avanade](https://www.avanade.com/en-us/services/artificial-intelligence) (2 years)
+6. Mountain View & San Francisco Accenture & Avanade Data & AI Solution Architecture - [Accenture](https://www.accenture.com/us-en/services/data-ai) & [Avanade](https://www.avanade.com/en-us/services/artificial-intelligence) (2 years)
 7. Mountain View & San Francisco Accenture & Avanade Financial Stability ML & Data Science - [United Way Bay Area](https://uwba.org/) (3.5 years)
 8. Santa Clara SCU Leavey Finance & Leading Innovative Organizations [(Google Scholar 3)](https://scholar.google.com/citations?hl=en&user=Ikhq9U0AAAAJ) (2 years)
 9. Mountain View & San Francisco Accenture & Avanade ML & Data Science and Strategy [(Google Scholar 2)](https://scholar.google.com/citations?hl=en&user=7F6YV8MAAAAJ) (6.5 years)
