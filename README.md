@@ -178,7 +178,7 @@ ________________________________________________________________________________
 * </> Bay Area ICS Alumni Reception Palo Alto
 * 🌥️ AWS re:Invent Conference
 * 🩵 Google Cloud Next Conference Las Vegas
-* 👩🏻‍🎓 Avanade Mountain View SISA Apprentice Program 
+* 👩🏻‍🎓 Avanade Mountain View Solution Architect (SISA) Apprentice Program 
 * 🍻 Accenture San Francisco Innovation Hub Annual Oktoberfest Celebration (2x)
 * 📩 PayPal x Women Impact Tech | Hiring and Networking San Jose [(Repo)](https://github.com/shawna-tuli-silicon-valley/paypal-data-science-recruitment/tree/main)
 * 🪩 Accenture New York Innovation Hub Diwali Party (3x)
@@ -494,7 +494,7 @@ ________________________________________________________________________________
 #### ![META](https://img.shields.io/badge/Meta-0082FB?style=for-the-badge&logo=meta&logoColor=white)
 
 #### ![ACCENTURE](https://img.shields.io/badge/Accenture-A100FF.svg?style=for-the-badge&logo=Accenture&logoColor=white)
-* Avanade Full Stack FDE Foundational Training, Avanade Full Stack FDE Core Training, Avanade Full Stack FDE Platform Training, Talent Quotient Generative AI Training, Talent Quotient Agentic AI Training, Avanade SISA Apprentice Program, Avanade License to Hire Recertification (2x), Avanade Leadership Accelerator, Avanade Generative AI Learning Path, Avanade Growth Mindset Training, Avanade License to Hire Certification
+* Avanade Full Stack FDE Foundational Training, Avanade Full Stack FDE Core Training, Avanade Full Stack FDE Platform Training, Talent Quotient Generative AI Training, Talent Quotient Agentic AI Training, Avanade Solution Architect (SISA) Apprentice Program, Avanade License to Hire Recertification (2x), Avanade Leadership Accelerator, Avanade Generative AI Learning Path, Avanade Growth Mindset Training, Avanade License to Hire Certification
 ___________________________________________________________________________________________________________________________________________________________________________
 #### BOOKS & PODCASTS
 
