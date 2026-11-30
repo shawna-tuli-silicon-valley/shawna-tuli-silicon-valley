@@ -425,7 +425,7 @@ ________________________________________________________________________________
 * ![iOS](https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=ios&logoColor=white) ![Xcode](https://img.shields.io/badge/Xcode-007ACC?style=for-the-badge&logo=Xcode&logoColor=white) ![macOS](https://img.shields.io/badge/mac%20os-000000?style=for-the-badge&logo=macos&logoColor=F0F0F0) ![Zsh](https://img.shields.io/badge/Zsh-F15A24.svg?style=for-the-badge&logo=Zsh&logoColor=white)
 
 #### Forward Deployed Engineering
-* Forward Deployed Engineering, AI Forward Deployed Engineering 
+* ![Forward Deployed Engineering](https://img.shields.io/badge/Forward_Deployed_Engineering-2563EB?style=for-the-badge&logo=github&logoColor=white) ![AI Forward Deployed Engineering](https://img.shields.io/badge/AI_Forward_Deployed_Engineering-5E5CE6?style=for-the-badge&logo=microsoftcopilot&logoColor=white)
 
 #### Agentic Artificial Intelligence
 * ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-8B5CF6?style=for-the-badge&logo=openai&logoColor=white) ![Responsible AI](https://img.shields.io/badge/Responsible_AI-059669?style=for-the-badge&logoColor=white)
