@@ -69,7 +69,7 @@ ________________________________________________________________________________
 39. Databricks Partner Tech Summit
 40. Accenture Innovation Experience at Dreamforce San Francisco
 41. NASA Astrophysics Data System (ADS), Harvard University
-42. Avanade Client Value Creation Recognition | Mountain View & San Francisco
+42. Avanade Client Value Creation Recognition | Mountain View & San Francisco (2x)
 ____________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
 #### BIG TECH AI FDE LEADERSHIP (2014-Present)  
@@ -79,7 +79,7 @@ ________________________________________________________________________________
 * ❗ Incoming ML Full Stack Developer at Amazon Mountain View
 * 🗒️ Incoming SCU Ciocca Center Graduate Business Consultant
 * 📜 Incoming SCU Ciocca Center Graduate
-* 🧭 Accenture Mountain View & San Francisco Innovation Hub Avanade Client Value Creation Recognition 
+* 🧭 Accenture Mountain View & San Francisco Innovation Hub Avanade Client Value Creation Recognition (2x)
 * 🎀 Strategist at Avanade North America Virtual Holidays Party 
 * 🌲 Christmas Wellness Event at Accenture Mountain View (Repo)
 * 🌌 NASA Astrophysics Data System (ADS), Harvard University
