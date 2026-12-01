@@ -22,8 +22,8 @@ ________________________________________________________________________________
 11. Mountain View Accenture & Avanade Wellness - 🫒🌸🙏🏼🍇🏺💅🏼💆🏻‍♀️☕🍫🕯️💐🏃🏻‍♀️🧴🪞⛳🧋🧺🎨🥑🌷🧘🏻‍♀️🐚🍃🍒🏓🫧🌹☀️🌻🧼🍝🥂🏊🏻🌬️🏸🥗🌱🎾🌶️🫖🌯🚶🏻‍♀️⛱️🟡🪄🌈🍂🎃🥻🥧⚯ ͛ 🌲(2.5 years)
 12. Mountain View & Northern California Accenture & Avanade Office (6.5 years)
 13. Mountain View & Northern California Accenture & Avanade Social (6.5 years)
-14. Mountain View & Northern California Accenture & Avanade Data & AI Social Engagement & Networking (2 years)
-15. Mountain View & Northern California Accenture & Avanade Social Engagement & Networking Events - 🛥️🏵️✏️🎄🎀 (1 year)
+14. Mountain View & Northern California Accenture & Avanade Data & AI Social Engagement & Networking - 🎀 (2 years)
+15. Mountain View & Northern California Accenture & Avanade Social Engagement & Networking Events - 🛥️🏵️✏️🎄 (1 year)
 16. Mountain View & San Francisco Accenture & Avanade Data Science for Social Good (1 year)
 17. Bicoastal Indian American (Brown) Community (Life)
 __________________________________________________________________________________________________________________________________________________________________________
@@ -80,7 +80,7 @@ ________________________________________________________________________________
 * 🗒️ Incoming SCU Ciocca Center Graduate Business Consultant
 * 📜 Incoming SCU Ciocca Center Graduate
 * 🧭 Accenture Mountain View & San Francisco Innovation Hub Avanade Client Value Creation Recognition (2x)
-* 🎀 Strategist at Avanade North America Virtual Holidays Party 
+* 🎀 Strategist at Avanade North America Data & AI Virtual Holidays Party 
 * 🌲 Christmas Wellness Event at Accenture Mountain View (Repo)
 * 🌌 NASA Astrophysics Data System (ADS), Harvard University
 * 🖨️ ML & Data Science Lead at Fortune 500 Information Technology Company Mountain View
