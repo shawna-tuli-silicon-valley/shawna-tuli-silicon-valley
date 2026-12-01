@@ -22,7 +22,7 @@ ________________________________________________________________________________
 11. Mountain View Accenture & Avanade Wellness - 🫒🌸🙏🏼🍇🏺💅🏼💆🏻‍♀️☕🍫🕯️💐🏃🏻‍♀️🧴🪞⛳🧋🧺🎨🥑🌷🧘🏻‍♀️🐚🍃🍒🏓🫧🌹☀️🌻🧼🍝🥂🏊🏻🌬️🏸🥗🌱🎾🌶️🫖🌯🚶🏻‍♀️⛱️🟡🪄🌈🍂🎃🥻🥧⚯ ͛ 🌲(2.5 years)
 12. Mountain View & Northern California Accenture & Avanade Office (6.5 years)
 13. Mountain View & Northern California Accenture & Avanade Social (6.5 years)
-14. Mountain View & Northern California Accenture & Avanade Social Engagement & Networking (6.5 years)
+14. Mountain View & Northern California Accenture & Avanade Data & AI Social Engagement & Networking (2 years)
 15. Mountain View & Northern California Accenture & Avanade Social Engagement & Networking Events - 🛥️🏵️✏️🎄🎀 (1 year)
 16. Mountain View & San Francisco Accenture & Avanade Data Science for Social Good (1 year)
 17. Bicoastal Indian American (Brown) Community (Life)
@@ -128,9 +128,9 @@ ________________________________________________________________________________
 * 🤎 Avanade Mountain View Virtual US Data & AI Coffee Painting Social (Repo) 
 * 🌱 Amarin Thai Protein-Powered Plates Wellness Event at Accenture Mountain View (Repo)
 * 🏸 Racket & Recharge Wellness Event at Accenture Mountain View (Repo)
-* ✴️ Claude Specialist at Avanade & Accenture Mountain View & Northern California Social Engagement & Networking (Repo)
+* ✴️ Claude Specialist at Avanade & Accenture Mountain View & Northern California Social Engagement & Networking Events (Repo)
 * ⛄ Initiator of Holidays Party at Accenture San Francisco Innovation Hub (2x) (Repo) 
-* 👡 Avanade Mountain View & Northern California Social Engagement & Networking Events Lead
+* 👡 Avanade Mountain View & Northern California Social Engagement & Networking Events Lead - assembling and holding events for 50+
 * 🧼 Self-Care Studio Wellness Event at Accenture Mountain View (Repo) 
 * 🌹 Accenture Mountain View Wellness Kits Facilitator (3x)
 * ♟️ Accenture Mountain View Northern California APAERG Board Game Social Poker Hostess 
@@ -226,7 +226,7 @@ ________________________________________________________________________________
 * 🍏 Freakonomics Radio Live with Stephen Dubner and special guests San Francisco
 * ❄️ Accenture San Francisco Innovation Hub AI Holidays Party
 * 🎄 Accenture San Francisco Innovation Hub Holidays Party (7x)
-* 👠 Avanade Northern California Social Engagement & Networking Champion - assembling and holding monthly events for 50+
+* 👠 Avanade Northern California Data & AI Social Engagement & Networking Champion
 * 🌎 Google AI for everyone Global Virtual Summit
 * 🔍 4) Accenture V360 Awards Submit - developed AI utility rate case management, led 7 Data Scientists [(Repo)](https://github.com/shawna-tuli-silicon-valley/accenture/tree/main) [(Student Repo)](https://github.com/bsteier/GRCResponder)
 * 🚚 2. ML & Data Science Manager at Amazon Mountain View - led 4 Cloud Engineers on PB mailboxes
