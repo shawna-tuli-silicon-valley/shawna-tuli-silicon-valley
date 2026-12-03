@@ -358,6 +358,8 @@ ________________________________________________________________________________
 * 📚 Stanford Splash [(Article)](https://stanforddaily.com/2016/04/13/behind-the-scenes-of-stanford-splash/)
 * 🐪 Rosicrucian Egyptian Museum Visit
 * 🇮🇳 Taj Mahal Visit
+
+![Shawna's GitHub Stats](https://github-readme-stats.vercel.app/api?username=shawna-tuli-silicon-valley&show_icons=true&theme=tokyonight)
 __________________________________________________________________________________________________________________________________________________________________________________________________
 #### PAPERS & POSTERS
 1. "Source of Supply | Product Group Shortages Due to Global Capacity Constraints" in Google Cloud.
