@@ -361,8 +361,6 @@ ________________________________________________________________________________
 
 ## 📊 GitHub Analytics
 
-https://github-readme-stats.vercel.app/api/top-langs/?username=shawna-tuli-silicon-valley
-
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=shawna-tuli-silicon-valley&theme=transparent" alt="GitHub Streak" />
 </p>
@@ -370,6 +368,8 @@ https://github-readme-stats.vercel.app/api/top-langs/?username=shawna-tuli-silic
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=shawna-tuli-silicon-valley&style=flat-square&color=0078D4" alt="Profile Views" />
 </p>
+
+##
 __________________________________________________________________________________________________________________________________________________________________________________________________
 #### PAPERS & POSTERS
 1. "Source of Supply | Product Group Shortages Due to Global Capacity Constraints" in Google Cloud.
