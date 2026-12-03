@@ -359,7 +359,7 @@ ________________________________________________________________________________
 * 🐪 Rosicrucian Egyptian Museum Visit
 * 🇮🇳 Taj Mahal Visit
 
-## 📊 GitHub Analytics
+#### GitHub Analytics
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=shawna-tuli-silicon-valley&theme=transparent" alt="GitHub Streak" />
@@ -369,7 +369,7 @@ ________________________________________________________________________________
   <img src="https://komarev.com/ghpvc/?username=shawna-tuli-silicon-valley&style=flat-square&color=0078D4" alt="Profile Views" />
 </p>
 
-##
+####
 __________________________________________________________________________________________________________________________________________________________________________________________________
 #### PAPERS & POSTERS
 1. "Source of Supply | Product Group Shortages Due to Global Capacity Constraints" in Google Cloud.
