@@ -362,6 +362,13 @@ ________________________________________________________________________________
 ## 📊 GitHub Analytics
 
 <p align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=shawna-tuli-silicon-valley&show_icons=true&rank_icon=github&include_all_commits=true" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shawna-tuli-silicon-valley&layout=compact" />
+</p>
+
+## 📊 GitHub Analytics
+
+<p align="center">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=shawna-tuli-silicon-valley&show_icons=true&theme=default" />
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shawna-tuli-silicon-valley&layout=compact&theme=default" />
 </p>
