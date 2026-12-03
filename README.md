@@ -362,19 +362,16 @@ ________________________________________________________________________________
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=shawna-tuli-silicon-valley&show_icons=true&rank_icon=github&include_all_commits=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shawna-tuli-silicon-valley&layout=compact" />
-</p>
-
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=shawna-tuli-silicon-valley&show_icons=true&theme=default" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shawna-tuli-silicon-valley&layout=compact&theme=default" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=shawna-tuli-silicon-valley&show_icons=true&theme=transparent&rank_icon=github&include_all_commits=true" alt="GitHub Stats" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shawna-tuli-silicon-valley&layout=compact&theme=transparent" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=shawna-tuli-silicon-valley&theme=default" />
+  <img src="https://streak-stats.demolab.com?user=shawna-tuli-silicon-valley&theme=transparent" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=shawna-tuli-silicon-valley&style=flat-square&color=0078D4" alt="Profile Views" />
 </p>
 __________________________________________________________________________________________________________________________________________________________________________________________________
 #### PAPERS & POSTERS
