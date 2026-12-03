@@ -22,7 +22,7 @@ ________________________________________________________________________________
 11. Mountain View Accenture & Avanade Wellness - 🫒🌸🙏🏼🍇🏺💅🏼💆🏻‍♀️☕🍫🕯️💐🏃🏻‍♀️🧴🪞⛳🧋🧺🎨🥑🌷🧘🏻‍♀️🐚🍃🍒🏓🫧🌹☀️🌻🧼🍝🥂🏊🏻🌬️🏸🥗🌱🎾🌶️🫖🌯🚶🏻‍♀️⛱️🟡🪄🌈🍂🎃🥻🥧⚯ ͛ 🌲(2.5 years bimonthly)
 12. Mountain View & Northern California Accenture & Avanade Office (6.5 years)
 13. Mountain View & Northern California Accenture & Avanade Social - 🍸 (6.5 years)
-14. Mountain View & Northern California Accenture & Avanade Data & AI Social Engagement & Networking - 🍽️🎀 (2 years monthly)
+14. Mountain View & Northern California Accenture & Avanade Data & AI Social Engagement & Networking - 🍽️🍨🎀 (2 years monthly)
 15. Mountain View & Northern California Accenture & Avanade Social Engagement & Networking Events - 🛥️🏵️✏️🎄 (1 year)
 16. Mountain View & San Francisco Accenture & Avanade Data Science for Social Good (1 year)
 17. Bicoastal Indian American (Brown) Community (Life)
