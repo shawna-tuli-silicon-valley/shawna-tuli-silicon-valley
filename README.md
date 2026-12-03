@@ -361,10 +361,7 @@ ________________________________________________________________________________
 
 ## 📊 GitHub Analytics
 
-<p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=shawna-tuli-silicon-valley&show_icons=true" />
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=shawna-tuli-silicon-valley&layout=compact" />
-</p>
+https://github-readme-stats.vercel.app/api/top-langs/?username=shawna-tuli-silicon-valley
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=shawna-tuli-silicon-valley&theme=transparent" alt="GitHub Streak" />
