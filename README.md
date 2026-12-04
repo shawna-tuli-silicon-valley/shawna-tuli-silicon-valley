@@ -82,7 +82,7 @@ ________________________________________________________________________________
 * 📜 Incoming SCU Ciocca Center Graduate
 * 🧭 Accenture Mountain View & San Francisco Innovation Hub Avanade Client Value Creation Recognition (2x)
 * 🎀 Strategist at Avanade North America Data & AI Virtual Holidays Party 
-* 🌲 Christmas Wellness Event at Accenture Mountain View (Repo)
+* 🌲 Initiator at Christmas Wellness Event at Accenture Mountain View (Repo)
 * 🌌 NASA Astrophysics Data System (ADS), Harvard University
 * 🖨️ ML & Data Science Lead at Fortune 500 Information Technology Company Mountain View
 * 📣 SCU Leavey LinkedIn Career Trek San Francisco 
@@ -219,7 +219,8 @@ ________________________________________________________________________________
 * 🎤 Elocutionist of Powering Your Network at International Women's Day at Accenture Mountain View - 100% full [(Repo)](https://github.com/shawna-tuli-silicon-valley/avanade-accenture-microsoft-silicon-valley-iwd-1)
 * 📒 Microsoft's Better Together: Innovate, Inspire, Impact - The Future of Leadership Mountain View 
 * 🌸 Instructor at Accenture Mountain View Wellness Fair
-* 🫒 Olive Oil Tasting Wellness Event at Accenture Mountain View 
+* 🫒 Olive Oil Tasting Wellness Event at Accenture Mountain View
+* 🍹 Architect at Avanade Northern California Social El Jardin Happy Hour
 * 🚋 ML & Data Science Panelist at Accenture San Francisco Innovation Hub University of Washington MSIS Recruitment 
 * 🗣️ Accenture San Francisco Innovation Hub FY25 Asian Pacific American Employee Resource Group Leadership Summit
 * 🛢️ CES 
@@ -267,6 +268,7 @@ ________________________________________________________________________________
 * 🌌 Avanade Create the Future Super Hero Award (3x)
 * 💖 Google Bay Area AI for everyone - recruited to Google Mountain View Gemini ML & Data Science [(Repo)](https://github.com/shawna-tuli-silicon-valley/google-bay-area-ai-for-everyone/tree/main)
 * 🌁 Accenture San Francisco Innovation Hub Generative AI Studio Member [(Article)](https://newsroom.accenture.com/news/2023/accenture-to-launch-network-of-generative-ai-studios-to-help-clients-accelerate-use-of-data-and-ai-technologies)
+* 🍷 Maker at Avanade Northern California Social The Wine Room Happy Hour
 * 🌄 Avanade AI & Automation and Intelligent Data Platform Practices Northern California Lead - arranged events for 8
 * 📦 1. ML & Data Science Manager at Amazon Mountain View - analyzed PB mailboxes and led 4 Cloud Engineers [(Repo)](https://github.com/shawna-tuli-silicon-valley/amazon-mountain-view-ai-and-data-science/tree/main)
 * ❤️ Google I/O Conference (8x)
