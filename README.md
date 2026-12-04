@@ -73,6 +73,7 @@ ________________________________________________________________________________
 ____________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
 #### BIG TECH AI FDE LEADERSHIP (2014-Present)  
+* 𖹭 Incoming TBA New Job
 * ‼️ Incoming AI at Fortune 500 Information Technology Company Mountain View 
 * 🧮 Incoming AI at Fortune 500 Information Technology Company Mountain View 
 * 🏡 Incoming Accenture Mountain View DSSG Lead at UWBA Phase 7, leading 6 Data Scientists (Repo)
