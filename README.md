@@ -86,8 +86,8 @@ ________________________________________________________________________________
 * 🌌 NASA Astrophysics Data System (ADS), Harvard University
 * 🖨️ ML & Data Science Lead at Fortune 500 Information Technology Company Mountain View
 * 📣 SCU Leavey LinkedIn Career Trek San Francisco 
-* 🥧 Thanksgiving Pie & Gratitude Wellness Event at Accenture Mountain View (Repo)
-* 🥻 Diwali Wellness Event at Accenture Mountain View (Repo)
+* 🥧 Thanksgiving Pie & Gratitude Wellness Event at Accenture Mountain View [(Repo)](https://github.com/shawna-tuli-silicon-valley/avanade-accenture-microsoft-silicon-valley-wellness-27)
+* 🥻 Diwali Wellness Event at Accenture Mountain View [(Repo)](https://github.com/shawna-tuli-silicon-valley/avanade-accenture-microsoft-silicon-valley-wellness-26)
 * 📂 SCU Leavey Navigating the AI Workspace 
 * 🐴 SCU Bronco Ventures Accelerator Demo Day
 * ⚛︎ SCU Multicultural & First Generation in STEM Dinner 
