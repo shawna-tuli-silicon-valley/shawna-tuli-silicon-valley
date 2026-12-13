@@ -8,7 +8,7 @@ My work centers on connecting the dots between cutting-edge AI — like generati
 I love building smart solutions, leading high-performing teams, and bridging the gap between technical innovation and executive financial strategy. Let’s connect and chat about where tech is taking us next!
 ____________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
-#### BIG TECH LEADERSHIP HIGHLIGHTS
+#### BIG TECH AI FORWARD DEPLOYED ENGINEERING LEADERSHIP HIGHLIGHTS
 1. Mountain View & San Francisco Microsoft ML & Data Science, Product Strategy, and BI [(Microsoft Learn)](https://learn.microsoft.com/en-us/users/shawnatuli-1762/?redeem=RN4ZKZ&WT.mc_id=ilt_partner_webpage_wwl&ocid=3103897&DCS=DEPR2550058&source=docs) [(Credly)](https://www.credly.com/users/shawna-tuli-2/badges/credly) (6.5 years)
 2. Mountain View & Sunnyvale Google ML & Data Science, Product Strategy, Advanced Analytics, and BI - [Google](https://ai.google) (14 weeks at [Google Photos](https://www.google.com/photos/about/); 1 year at [Google Cloud](https://cloud.google.com/), [Google Play](https://play.google.com/store/games?hl=en_US), and [Google One](https://one.google.com/about/))
 3. Mountain View & San Francisco Amazon AI Forward Deployed Engineering, ML & Data Science, Product Strategy, Advanced Analytics, and BI - [Amazon](https://www.aboutamazon.com/artificial-intelligence-ai-news) (2 years at Amazon Mailbox Core; 4 weeks at [Amazon Web Services Sharecare](https://www.sharecare.com/); 11 weeks at [Amazon](https://www.aboutamazon.com/artificial-intelligence-ai-news) ML)
@@ -27,7 +27,7 @@ ________________________________________________________________________________
 16. Mountain View & San Francisco Accenture & Avanade Data Science for Social Good (1 year)
 17. Bicoastal Indian American (Brown) Community (Life)
 __________________________________________________________________________________________________________________________________________________________________________
-#### BIG TECH AWARD HIGHLIGHTS
+#### BIG TECH AI FORWARD DEPLOYED ENGINEERING AWARD HIGHLIGHTS
 1. AWS re:Invent Conference | Las Vegas
 2. Accenture Communications, Media & Technology Industry Day | Mountain View & San Francisco (2x)
 3. PayPal x Women Impact Tech Hiring & Networking | San Jose
