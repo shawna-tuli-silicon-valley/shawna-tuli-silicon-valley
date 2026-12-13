@@ -97,11 +97,11 @@ ________________________________________________________________________________
 * ⚙️ ML & Data Science Lead at Fortune 500 Information Technology Company Mountain View
 * 🍸 Microsoft Avanade Northern California Representative at National MS Society Bay Area Dinner of Champions 
 * 😸 Los Gatos High School 10-Year Reunion
-* 🎃 Halloween Hot Cocoa Bar & Trivia Wellness Event at Accenture Mountain View (Repo)
+* 🎃 Halloween Hot Cocoa Bar & Trivia Wellness Event at Accenture Mountain View [(Repo)](https://github.com/shawna-tuli-silicon-valley/avanade-accenture-microsoft-silicon-valley-wellness-25)
 * ☁️ Accenture Innovation Experience at Dreamforce San Francisco 
 * 🟣 Avanade Mountain View Claude AI Pilot User
 * 🎇 Microsoft Mountain View Diwali Party
-* 🍂 Autumn Soy Candle Making Wellness Event at Accenture Mountain View (Repo)
+* 🍂 Autumn Soy Candle Making Wellness Event at Accenture Mountain View [(Repo)](https://github.com/shawna-tuli-silicon-valley/avanade-accenture-microsoft-silicon-valley-wellness-24)
 * ⚪️ 3. Technical Lead at Amazon Web Services Sharecare Mountain View
 * 🔵 Intel Santa Clara Museum Visit 
 * ✏️ Accenture Mountain View Back to School Drive 
@@ -112,7 +112,7 @@ ________________________________________________________________________________
 * 🪄 Reflect, Reset, Manifest Wellness Event at Accenture Mountain View (Repo) 
 * 🍾 Accenture San Francisco Northern California Engagement Leadership End-of-Year Celebration at Bare Bottles
 * 📖 Santa Clara University Leavey School of Business Evening MBA Finance & Leading Innovative Organizations Candidate
-* 🟡 The Dome SJ Pickleball & Positivity Wellness Event at Accenture Mountain View (Repo)
+* 🟡 The Dome SJ Pickleball & Positivity Wellness Event at Accenture Mountain View [(Repo)](https://github.com/shawna-tuli-silicon-valley/avanade-accenture-microsoft-silicon-valley-wellness-23)
 * 𓂃🪶 Collaborator at Avanade Client Stories (3x)
 * 👑 ML & Data Science Lead SISA at Fortune 500 Healthcare Company Mountain View
 * 🏘️ Data Scientist at Fortune 500 Real Estate Company Mountain View
