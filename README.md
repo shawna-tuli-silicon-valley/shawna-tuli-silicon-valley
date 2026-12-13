@@ -72,7 +72,7 @@ ________________________________________________________________________________
 42. Avanade Client Value Creation Recognition | Mountain View & San Francisco (2x)
 ____________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
-#### BIG TECH AI FDE LEADERSHIP (2014-Present)  
+#### BIG TECH AI FORWARD DEPLOYED ENGINEERING LEADERSHIP (2014-Present)  
 * 𖹭 Incoming TBA New Job Silicon Valley
 * ‼️ Incoming AI at Fortune 500 Information Technology Company Mountain View 
 * 🧮 Incoming AI at Fortune 500 Information Technology Company Mountain View 
