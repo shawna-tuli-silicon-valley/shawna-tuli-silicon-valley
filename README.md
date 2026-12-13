@@ -15,7 +15,7 @@ ________________________________________________________________________________
 4. Mountain View & San Francisco Meta ML & Data Science, Product Strategy, and BI - [Meta](https://www.meta.com/about/)
 5. Mountain View & San Francisco Accenture & Avanade AI Forward Deployed Engineering, ML & Data Science, Product Strategy, Advanced Analytics, Software Engineering, Data Engineering, BI, and Business Analytics - [Accenture](https://www.accenture.com/us-en/services/data-ai) & [Avanade](https://www.avanade.com/en-us/services/artificial-intelligence) (6.5 years)
 6. Mountain View & San Francisco Accenture & Avanade Data & AI Solution Architecture - [Accenture](https://www.accenture.com/us-en/services/data-ai) & [Avanade](https://www.avanade.com/en-us/services/artificial-intelligence) (2.5 years)
-7. Mountain View & San Francisco Accenture & Avanade Financial Stability ML & Data Science and BI - 3️⃣🏡 (3.5 years)
+7. Mountain View & San Francisco Accenture & Avanade Financial Stability ML & Data Science and BI - 🌉🗳️3️⃣🏠💫🌟🏡 (3.5 years)
 8. Santa Clara SCU Leavey Finance & Leading Innovative Organizations [(Google Scholar 3)](https://scholar.google.com/citations?hl=en&user=Ikhq9U0AAAAJ) (2 years)
 9. Mountain View & San Francisco Accenture & Avanade ML & Data Science and Strategy [(Google Scholar 2)](https://scholar.google.com/citations?hl=en&user=7F6YV8MAAAAJ) (6.5 years)
 10. Mountain View UCI ICS & Penn Medicine Global Radiation Oncology Data Science [(Google Scholar 1)](https://scholar.google.com/citations?user=72mqLEoAAAAJ&hl=en) (6 years)
@@ -232,7 +232,7 @@ ________________________________________________________________________________
 * 🌎 Google AI for everyone Global Virtual Summit
 * 🔍 4) Accenture V360 Awards Submit - developed AI utility rate case management, led 7 Data Scientists [(Repo)](https://github.com/shawna-tuli-silicon-valley/accenture/tree/main) [(Student Repo)](https://github.com/bsteier/GRCResponder)
 * 🚚 2. ML & Data Science Manager at Amazon Mountain View - led 4 Cloud Engineers on PB mailboxes
-* 🔈Orator at Accenture Mountain View DSSG at UWBA Phase 3 Presentation (6x)
+* 🔈Orator at Accenture Mountain View DSSG at UWBA Phases (36x)
 * 3️⃣ Accenture Mountain View & San Francisco Innovation Hub DSSG Lead at UWBA Phase 3, led 7 Data Scientists [(Repo)](https://github.com/shawna-tuli-silicon-valley/accenture-uwba-ai-and-data-science-2/tree/main)
 * 🏴󠁧󠁢󠁥󠁮󠁧󠁿 London Natural History Museum Visit 
 * 🗳️ Accenture Mountain View & San Francisco Innovation Hub DSSG Lead at UWBA Brunch & Ballots [(Repo)](https://github.com/shawna-tuli-silicon-valley/uwba-ai-and-data-science/tree/main)
@@ -249,7 +249,6 @@ ________________________________________________________________________________
 * 🎲 Accenture San Francisco Strategy & Consulting Day
 * ⭐ Google Visitor Experience Visit [(Article)](https://blog.google/inside-google/company-announcements/google-office-tour/)
 * 📱 Apple Park Visitor Center Visit
-* 🔊 Orator at Accenture Mountain View DSSG at UWBA Phase 2 Presentation (6x)
 * 🌇 Accenture New York Innovation Hub Generative AI Studio Visit (3x)
 * 🗽 Accenture New York Innovation Hub Visit (3x)
 * 🎙 Emcee at Avanade North America Data & AI Community Call 
