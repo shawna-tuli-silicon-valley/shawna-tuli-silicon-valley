@@ -515,6 +515,10 @@ ________________________________________________________________________________
 
 * Principles by Ray Dalio, Think Fast, Talk Smart: The Podcast, Think Fast Talk Smart: Communication Techniques, Strategy & Management [(Repo)](https://github.com/shawna-tuli-silicon-valley/strategy-and-management-books), Venture Capital [(Repo)](https://github.com/shawna-tuli-silicon-valley/venture-capital-books), National Public Radio, People I (Mostly) Admire, Likeable Badass: How Women Get the Success They Deserve, Stanford Business Magazine, TED Talks, Harvard Business Review, Freakonomics, Rich Habits Podcast
 ___________________________________________________________________________________________________________________________________________________________________________
+#### CERTIFICATES
+* Coursera The Wharton School - Introduction to Marketing [(Certificate)](https://www.coursera.org/account/accomplishments/certificate/NMFXW69JVDJX)
+* Coursera University of California, Davis - SQL for Data Science [(Certificate)](https://www.coursera.org/account/accomplishments/certificate/TG58RPJKTBB9)
+____________________________________________________________________________________________________________________________________________________________________________
 #### EDUCATION
 * Santa Clara University Leavey School of Business Evening Master of Business Administration in Finance & Leading Innovative Organizations - Naumes Family Leavey School of Business Graduate Endowed Scholarship, Graduate Women in Business, and Dance
   * Courses: Business and the Common Good, Doing Business in Silicon Valley, Effective Business Communications, Ethics for Managers, Finance Elective 1, Finance Elective 2, Finance Elective 3, Finance Elective 4, Finance Elective 5, Finance Elective 6, Financial Accounting, Financial Management, Leading Innovative Organizations Elective 1, Leading Innovative Organizations Elective 2, Leading Innovative Organizations Elective 3, Leading Innovative Organizations Elective 4, Leading Innovative Organizations Elective 5, Leading Innovative Organizations Elective 6, Leading People and Organizations, Managerial Economics, Marketing is Everything / Strategies and Decisions, Operations Management, Predictive & Business Analytics, Predictive Analytics & Decision Making, Statistics & Descriptive Analytics, and Strategic Analysis 
@@ -531,13 +535,6 @@ ________________________________________________________________________________
 * Stanford University Department of Computer Science Certificate in Girl Code Program in Computer Science [(Repo)](https://github.com/shawna-tuli-silicon-valley/stanford-engineering-computer-science-girl-code)
   * Lower-Division Course: Introduction to Java
 * Marvin Ridge High School - Valedictorian*, International Baccalaureate, National Speech & Debate Association Degree of Excellence*, Future Business Leaders of America, North Carolina Council on Economic Education Economics Challenge "Top 5," Science Olympiad Union County "Top 3" (2x), National Honor Society, 700+ Volunteer Hours in Radiation Oncology at Atrium Health Pineville and Novant Health Presbyterian Medical Center, and Kathak North Indian Classical Dance (10 years) [(Repo)](https://github.com/shawna-tuli-silicon-valley/mrhs-international-baccalaureate) [(Repo)](https://github.com/shawna-tuli-silicon-valley/mrhs-north-carolina-forensic-league-state-championship)
-
-_____________________________________________________________________________________________________________________________________________________________________________
-
-#### CERTIFICATES
-* Coursera The Wharton School - Introduction to Marketing [(Certificate)](https://www.coursera.org/account/accomplishments/certificate/NMFXW69JVDJX)
-* Coursera University of California, Davis - SQL for Data Science [(Certificate)](https://www.coursera.org/account/accomplishments/certificate/TG58RPJKTBB9)
-
 _____________________________________________________________________________________________________________________________________________________________________________
 #### INTERESTS
 I am strength training, walking, healthy cooking, coding, reading, studying, watching movies and shows, dancing, playing tennis, badminton, pickleball, and golf, shopping, painting, traveling, and visiting beaches, lakes, restaurants, coffee, concerts, and festivals. 
