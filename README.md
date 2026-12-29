@@ -63,7 +63,7 @@ ________________________________________________________________________________
 33. Stanford University Libraries (5x)
 34. United Way Bay Area SparkPoint Summit
 35. Databricks Data + AI Summit | San Francisco
-36. UCI ICS Project Expo | Irvine (6x)
+36. UCI ICS Project Expo | Irvine (7x)
 37. Harvard Business Review Advisor
 38. LinkedIn Expert Contributor in ML & Data Science
 39. Databricks Partner Tech Summit
