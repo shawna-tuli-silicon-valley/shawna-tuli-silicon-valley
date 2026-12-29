@@ -73,7 +73,7 @@ ________________________________________________________________________________
 ____________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
 #### BIG TECH AI FORWARD DEPLOYED ENGINEERING LEADERSHIP (2014-Present)  
-* > Accenture Flex Mountain View AI Forward Deployed Engineering Leader (Repo)
+* 💟 Accenture Flex Mountain View AI Forward Deployed Engineering Leader (Repo)
 * ♡ Incoming TBA New Job Silicon Valley
 * ‼️ Incoming AI at Fortune 500 Information Technology Company Mountain View 
 * 🧮 Incoming AI at Fortune 500 Information Technology Company Mountain View 
