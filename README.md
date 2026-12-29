@@ -36,7 +36,7 @@ ________________________________________________________________________________
 6. Google’s cloud business turns profitable for the first time on record | Sunnyvale
 7. Google I/O | Mountain View (8x)
 8. Accenture Applied Intelligence Strategy Summer Conference San Francisco
-9. Accenture V360 Awards in Innovation Submit | Mountain View & San Francisco (5x)
+9. Accenture V360 Awards in Innovation Submit | Mountain View & San Francisco (6x)
 10. Avanade Best Baker | Mountain View & San Francisco
 11. Avanade We Believe Everyone Counts Super Hero | Mountain View & San Francisco (2x)
 12. Avanade We Deliver with Excellence Super Hero | Mountain View & San Francisco
