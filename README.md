@@ -1,7 +1,7 @@
 ![MICROSOFT](https://img.shields.io/badge/Microsoft-666666?style=for-the-badge&logo=microsoft&logoColor=white) ![GOOGLE](https://img.shields.io/badge/Google-4285F4?logo=google&logoColor=fff&style=for-the-badge) ![AMAZON](https://img.shields.io/badge/Amazon-FF9900.svg?style=for-the-badge&logo=Amazon&logoColor=white) ![META](https://img.shields.io/badge/Meta-0082FB?style=for-the-badge&logo=meta&logoColor=white) <img src="https://img.shields.io/badge/Accenture-A100FF?style=for-the-badge&logo=Amazon&logoColor=white"/>
 
 
-As a proud San Jose local, I have spent the last 12.5+ years immersed in Silicon Valley tech — including 6.5 rewarding years as a Lead Data Scientist and AI Forward Deployed Engineering Associate Manager at Accenture and Avanade (Accenture-Microsoft Joint Venture) in Mountain View and San Francisco.
+As a proud San Jose local, I have spent the last 12.5+ years immersed in Silicon Valley tech — including 6.5+ rewarding years as a Lead Data Scientist and AI Forward Deployed Engineering Associate Manager at Accenture and Avanade (Accenture-Microsoft Joint Venture) in Mountain View and San Francisco.
 
 My work centers on connecting the dots between cutting-edge AI — like generative and agentic models — and everyday business impact. I am endlessly curious about how technology drives enterprise value, which is why you will also find me pursuing my Evening MBA in Finance & Leading Innovative Organizations at Santa Clara University Leavey School of Business while looking toward future corporate board leadership.
 
@@ -15,11 +15,11 @@ ________________________________________________________________________________
 4. Mountain View & San Francisco Meta ML & Data Science, Product Strategy, and BI - [Meta](https://www.meta.com/about/)
 5. Mountain View & San Francisco Accenture & Avanade AI Forward Deployed Engineering, ML & Data Science, Product Strategy, Advanced Analytics, Software Engineering, Data Engineering, BI, and Business Analytics - [Accenture](https://www.accenture.com/us-en/services/data-ai) & [Avanade](https://www.avanade.com/en-us/services/artificial-intelligence) (6.5 years)
 6. Mountain View & San Francisco Accenture & Avanade Data & AI Solution Architecture - [Accenture](https://www.accenture.com/us-en/services/data-ai) & [Avanade](https://www.avanade.com/en-us/services/artificial-intelligence) (2.5 years)
-7. Mountain View & San Francisco Accenture & Avanade Data Science for Social Good United Way Bay Area ML & Data Science, Advanced Analytics, BI, Business Analytics, and Financial Strategy - 🌉🗳️3️⃣🏠💫🌟🏡 (3.5 years)
+7. Mountain View & San Francisco Accenture & Avanade Data Science for Social Good United Way Bay Area ML & Data Science, Advanced Analytics, BI, Business Analytics, and Financial Strategy - 🌉🗳️3️⃣🏠💫🌟🏡 (3.5+ years)
 8. Santa Clara SCU Leavey Finance & Leading Innovative Organizations [(Google Scholar 3)](https://scholar.google.com/citations?hl=en&user=Ikhq9U0AAAAJ) (2 years)
 9. Mountain View & San Francisco Accenture & Avanade ML & Data Science and Strategy [(Google Scholar 2)](https://scholar.google.com/citations?hl=en&user=7F6YV8MAAAAJ) (6.5 years)
 10. Mountain View UCI ICS & Penn Medicine Global Radiation Oncology Data Science [(Google Scholar 1)](https://scholar.google.com/citations?user=72mqLEoAAAAJ&hl=en) (6 years)
-11. Mountain View Accenture & Avanade Wellness - 🫒🌸🙏🏼🍇🏺💅🏼💆🏻‍♀️☕🍫🕯️💐🏃🏻‍♀️🧴🪞⛳🧋🧺🎨🥑🌷🧘🏻‍♀️🐚🍃🍒🏓🫧🌹☀️🌻🧼🍝🥂🏊🏻🌬️🏸🥗🌱🎾🌶️🫖🌯🚶🏻‍♀️⛱️🟡🪄🌈🍂🎃🥻🥧⚯ ͛ 🌲(2.5 years bimonthly)
+11. Mountain View Accenture & Avanade Wellness - 🫒🌸🙏🏼🍇🏺💅🏼💆🏻‍♀️☕🍫🕯️💐🏃🏻‍♀️🧴🪞⛳🧋🧺🎨🥑🌷🧘🏻‍♀️🐚🍃🍒🏓🫧🌹☀️🌻🧼🍝🥂🏊🏻🌬️🏸🥗🌱🎾🌶️🫖🌯🚶🏻‍♀️⛱️🟡🪄🌈🍂🎃🥻🥧⚯ ͛ 🌲(2.5+ years bimonthly)
 12. Mountain View & Northern California Accenture & Avanade Office (6.5 years)
 13. Mountain View & Northern California Accenture & Avanade Social - 🍹🍷🍸 (6.5 years)
 14. Mountain View & Northern California Accenture & Avanade Data & AI Social Engagement & Networking - 🍽️🎀 (2 years monthly)
