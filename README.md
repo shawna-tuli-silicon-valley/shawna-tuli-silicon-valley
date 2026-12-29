@@ -118,7 +118,7 @@ ________________________________________________________________________________
 * 👑 ML & Data Science Lead SISA at Fortune 500 Healthcare Company Mountain View
 * 🏘️ Data Scientist at Fortune 500 Real Estate Company Mountain View
 * 📙 Avanade Internship Pitch Competition Lead
-* 📍 UCI ICS Project Expo (6x) 
+* 📍 UCI ICS Project Expo (7x) 
 * 🌟 Accenture Mountain View DSSG Lead at UWBA Phase 6, leading 6 Data Scientists (Repo)
 * 🏵️ Avanade Northern California Orange Day San Francisco Celebration (6x)
 * 🛥️ Avanade Northern California Orange Day Celebrations Planning
