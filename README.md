@@ -74,11 +74,11 @@ ________________________________________________________________________________
 
 #### BIG TECH AI FORWARD DEPLOYED ENGINEERING LEADERSHIP (2014-Present)  
 * ♡ Incoming TBA New Job Silicon Valley
-* 💟 Incoming Mountain View AI Forward Deployed Engineering Leader (Repo)
-* ai 7) Incoming Accenture V360 Awards Submit - TBA 
-* ‼️ Incoming AI at Fortune 500 Information Technology Company Mountain View 
-* 🧮 Incoming AI at Fortune 500 Information Technology Company Mountain View 
-* 🏡 Incoming Accenture Mountain View DSSG Lead at UWBA Phase 7, leading 6 Data Scientists (Repo)
+* 💟 Mountain View AI Forward Deployed Engineering Leader (Repo)
+* ai 7) Accenture V360 Awards Submit - TBA 
+* ‼️ AI at Fortune 500 Information Technology Company Mountain View 
+* 🧮 AI at Fortune 500 Information Technology Company Mountain View 
+* 🏡 Accenture Mountain View DSSG Lead at UWBA Phase 7, leading 6 Data Scientists (Repo)
 * ❗ Incoming ML Full Stack Developer at Amazon Mountain View
 * 🗒️ Incoming SCU Ciocca Center Graduate Business Consultant
 * 📜 Incoming SCU Ciocca Center Graduate
