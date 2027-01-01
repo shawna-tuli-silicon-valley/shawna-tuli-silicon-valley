@@ -73,7 +73,7 @@ ________________________________________________________________________________
 ____________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
 #### BIG TECH AI FORWARD DEPLOYED ENGINEERING LEADERSHIP (2014-Present)  
-* ♡ Incoming TBA New Job Silicon Valley
+* ♡ TBA New Job Silicon Valley
 * 💟 Mountain View AI Forward Deployed Engineering Leader (Repo)
 * ai 7) Accenture V360 Awards Submit - TBA 
 * ‼️ AI at Fortune 500 Information Technology Company Mountain View 
